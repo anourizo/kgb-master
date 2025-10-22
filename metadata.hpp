@@ -16,6 +16,10 @@
 
 #define GEVOLUTION_VERSION 1.2
 
+#ifndef GRADIENT_ORDER
+#define GRADIENT_ORDER 1
+#endif
+
 #ifndef MAX_OUTPUTS
 #define MAX_OUTPUTS 512
 #endif

@@ -227,6 +227,10 @@ int main(int argc, char **argv)
 
 	COUT << "running on " << n*m << " cores." << endl;
 
+	#if GRADIENT_ORDER > 1
+	COUT << " compiled with GRADIENT_ORDER=" << GRADIENT_ORDER << endl;
+	#endif
+
 	if (settingsfile == NULL)
 	{
 		COUT << COLORTEXT_RED << " error" << COLORTEXT_RESET << ": no settings file specified!" << endl;
@@ -300,7 +304,7 @@ int main(int argc, char **argv)
 	box[1] = sim.numpts;
 	box[2] = sim.numpts;
 
-	Lattice lat(3,box,1);
+	Lattice lat(3,box,GRADIENT_ORDER);
 	Lattice latFT;
 	latFT.initializeRealFFT(lat,0);
 
