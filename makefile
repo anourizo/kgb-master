@@ -25,7 +25,7 @@ DGEVOLUTION  += -DCOLORTERMINAL
 DGEVOLUTION  += -DHAVE_HICLASS    # -DHAVE_HICLASS  or -DHAVE_CLASS requires LIB -lclass. The initial conditions are provided by hiclass! If turned off the IC files should be provided!
 DGEVOLUTION  += -DHAVE_HICLASS_BG    # -DHAVE_HICLASS requires LIB -lclass. The BG quantities are provided by hiclass and also parameters like c_s^2,w ...
 #DGEVOLUTION  += -DHAVE_HEALPIX  # requires LIB -lchealpix
-DGEVOLUTION  += -DGRADIENT_ORDER=2
+DGEVOLUTION  += -DGRADIENT_ORDER=1
 
 CDBG +=
 CFLAGS += $(CDBG)
