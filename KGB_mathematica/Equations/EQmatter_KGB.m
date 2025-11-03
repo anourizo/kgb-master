@@ -1,2 +1,3 @@
 (* Created with the Wolfram Language : www.wolfram.com *)
-CD[-\[Nu]][stressenergy[-\[Mu], \[Nu]]]
+metricg[\[Nu], \[Gamma]$60190]*CD[-\[Nu]][stressenergy[-\[Mu], 
+   -\[Gamma]$60190]]
